@@ -3,7 +3,7 @@ Author: Louis Goodnews
 Date: 2025-08-20
 """
 
-from core.core import ImmutableBaseObject, MutableBaseObject
+from .core.core import ImmutableBaseObject, MutableBaseObject
 
 
 def main() -> None:
